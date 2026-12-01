@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "промпта",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "Закладки"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -190,7 +189,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6ac50ffcf5cf9681",
+  "active": "403f39b817e2b7df",
   "lastOpenFiles": [
     "Тест синхронизации Windows.md",
     "Генерация картинок/Заметки для ИИ.md",
