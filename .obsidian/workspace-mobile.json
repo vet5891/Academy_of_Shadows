@@ -77,8 +77,7 @@
               "title": "izotta"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -221,6 +220,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Меню быстрого перехода": false,
       "graph:Граф": false,
       "canvas:Создать новый холст": false,
@@ -230,7 +230,7 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "9668a9ce46f7c9c0",
+  "active": "c57f7542294538a8",
   "lastOpenFiles": [
     "Идеи.md",
     "Разное.md",
