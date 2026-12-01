@@ -26,7 +26,7 @@
     "editor:move-caret-left",
     "editor:insert-horizontal-rule"
   ],
-  "spellcheck": false,
+  "spellcheck": true,
   "tabSize": 6,
   "useTab": false,
   "newLinkFormat": "absolute",
