@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Генерация картинок/Заметки для ИИ.md",
+                "file": "Генерация картинок/Инструкции для ИИ/02_DICTIONARY.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Заметки для ИИ"
+              "title": "02_DICTIONARY"
             }
           }
         ]
@@ -99,8 +99,8 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Генерация картинок/Заметки для ИИ.md",
-                "collapseAll": false,
+                "file": "Генерация картинок/Инструкции для ИИ/02_DICTIONARY.md",
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -174,8 +174,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,10 +188,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "403f39b817e2b7df",
+  "active": "6a77dee5c785b2b5",
   "lastOpenFiles": [
-    "Тест синхронизации Windows.md",
+    "Генерация картинок/Инструкции для ИИ/01_TEMPLATE.md",
+    "Генерация картинок/Инструкции для ИИ/02_DICTIONARY.md",
+    "Генерация картинок/Инструкции для ИИ/00_SYSTEM.md",
     "Генерация картинок/Заметки для ИИ.md",
+    "Генерация картинок/Инструкции для ИИ",
+    "Тест синхронизации Windows.md",
     "Генерация картинок"
   ]
 }
