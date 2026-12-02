@@ -41,16 +41,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Генерация картинок/RealVisXL_V5.0_Lightning_fp16.md",
+                "file": "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "RealVisXL_V5.0_Lightning_fp16"
+              "title": "JuggernautXL_Ragnarok_ByRunDiffusion"
+            }
+          },
+          {
+            "id": "35106427617bb885",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "РУССКИЙ ЯЗЫК.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "РУССКИЙ ЯЗЫК"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -219,8 +233,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "32f5c08dbf248035",
+  "active": "35106427617bb885",
   "lastOpenFiles": [
+    "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
+    "РУССКИЙ ЯЗЫК.md",
+    "Без названия",
     "Генерация картинок/Сравнения.md",
     "Генерация картинок/RealVisXL_V5.0_Lightning_fp16.md",
     "Генерация картинок/Заметки для ИИ.md",
