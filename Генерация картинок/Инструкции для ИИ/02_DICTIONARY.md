@@ -537,3 +537,43 @@
 - водяной знак = watermark
 - текст = text
 - подпись = signature
+
+# ДЕФЕКТЫ И ФИКСЫ
+
+#дефекты
+
+- ИИ-шное лицо = replace plastic AI-looking face with natural human skin, visible pores and subtle imperfections, real photograph look
+
+- восковая кожа = remove waxy skin, add natural skin texture with pores and micro-contrast
+
+- мыльные детали = restore fine detail and sharp focus, remove blur
+
+- плывёт вышивка / орнамент = make embroidery and ornament coherent, consistent repeating pattern, crisp stitches
+
+- кривые руки / 4 пальца = correct hand anatomy, five fingers per hand, natural knuckles and nails
+
+- сросшиеся пальцы = separate fused fingers, correct finger count
+
+- левитирующий предмет = attach object firmly to hand, fingers wrapped around it, correct contact and grip
+
+- слетает одежда = keep garments fully on, closed zipper and high collar, no exposed skin
+
+- мёртвый / плоский свет = add realistic light direction, soft shadows and specular highlights
+
+- грязный фон / артефакты = clean background, remove artifacts and stray objects, smooth gradient
+
+- лицо изменилось = preserve exact face identity, do not reinterpret facial features
+
+- композиция поехала = preserve exact pose, framing and composition
+
+- пересвет / кричащие цвета = reduce oversaturation, natural color balance
+
+- водяной знак / текст = remove watermark, text and logos
+
+- шрам стал сыпью = render a healed raised scar with suture marks, not rash or makeup
+
+- стеклянные глаза = natural eyes with moist catchlight, iris detail, realistic eyelashes
+
+- волосы шлемом = natural hair strands, flyaways, realistic hairline
+
+- ткань как пластик = realistic fabric weave, sheen and fold physics

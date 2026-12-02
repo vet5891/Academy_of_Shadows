@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Генерация картинок/Заметки для ИИ.md",
+                "file": "Генерация картинок/RealVisXL_V5.0_Lightning_fp16.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Заметки для ИИ"
+              "title": "RealVisXL_V5.0_Lightning_fp16"
             }
           }
         ],
@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#Исправления",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -221,12 +221,16 @@
   },
   "active": "32f5c08dbf248035",
   "lastOpenFiles": [
-    "Идеи.md",
+    "Генерация картинок/Сравнения.md",
+    "Генерация картинок/RealVisXL_V5.0_Lightning_fp16.md",
     "Генерация картинок/Заметки для ИИ.md",
-    "Генерация картинок/Инструкции для ИИ/01_TEMPLATE.md",
-    "Генерация картинок/Инструкции для ИИ/00_SYSTEM.md",
-    "Генерация картинок/Инструкции для ИИ/02_DICTIONARY.md",
+    "Генерация картинок/LORA шаги.md",
     "Генерация картинок/Инструкции для ИИ/04_EXTENSIONS.md.md",
+    "Разное.md",
+    "Генерация картинок/Инструкции для ИИ/02_DICTIONARY.md",
+    "Генерация картинок/Инструкции для ИИ/00_SYSTEM.md",
+    "Генерация картинок/Инструкции для ИИ/01_TEMPLATE.md",
+    "Идеи.md",
     "Генерация картинок/Инструкции для ИИ/03_EXAMPLES.md.md",
     "Генерация картинок/Инструкции для ИИ",
     "Тест синхронизации Windows.md",
