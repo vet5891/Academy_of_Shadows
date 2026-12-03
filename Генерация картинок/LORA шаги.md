@@ -14,7 +14,7 @@
 2. `… front-facing, warm window light, slight smile` +
 3. `… three-quarter left view, neutral background, soft light, neutral expression`  +
 4. `… three-quarter right view, cool daylight, neutral expression`  +
-5. `… left profile, neutral background, soft light`
+5. `… left profile, neutral background, soft light`  +
 6. `… right profile, warm side light`
 7. `… tight close-up, face fills the frame, soft light`
 8. `… slight head tilt, gentle smile, daylight`
