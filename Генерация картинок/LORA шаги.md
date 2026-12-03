@@ -16,9 +16,9 @@
 4. `… three-quarter right view, cool daylight, neutral expression`  +
 5. `… left profile, neutral background, soft light`  +
 6. `… right profile, warm side light`  +
-7. `… tight close-up, face fills the frame, soft light`
-8. `… slight head tilt, gentle smile, daylight`
-9. `… looking slightly upward, soft light, thoughtful expression`
+7. `… tight close-up, face fills the frame, soft light`  +
+8. `… slight head tilt, gentle smile, daylight`  +
+9. `… looking slightly upward, soft light, thoughtful expression  +`
 10. `… looking slightly downward, soft shadow, serene expression`
 
 («…» = константа выше. Для этих кадров **bypass PLUS(full)**, FACE weight 0.8.)
