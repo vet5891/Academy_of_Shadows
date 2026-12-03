@@ -30,6 +30,19 @@ bad anatomy, extra fingers, watermark, text, signature, low quality
 ```
 
 ---
+## 🏷️ Caption-нюанс для этих кадров ???
+
+Видны **голые плечи** (без одежды). Добавь в .txt, чтобы LoRA не «впёк» это как одежду:
+
+1
+
+Izotta, young woman, face close-up, bare shoulders, no clothing, braided updo, earrings, neutral gray background, soft studio light, calm
+
+---
+
+
+
+
 
 # 📁 Как устроен пак: файлы, папки, дубли
 
