@@ -11,7 +11,7 @@
 Константа во всех: `young woman, oval face, dark brown hair, hazel-green eyes, fair warm skin, face close-up, photorealistic, sharp face, natural skin texture` + переменная ниже. Причёску не трогаем (тянется из референса).
 
 1. `… front-facing, neutral gray background, soft studio light, calm expression`  +
-2. `… front-facing, warm window light, slight smile` 
+2. `… front-facing, warm window light, slight smile` +
 3. `… three-quarter left view, neutral background, soft light, neutral expression`  
 4. `… three-quarter right view, cool daylight, neutral expression`  
 5. `… left profile, neutral background, soft light`
