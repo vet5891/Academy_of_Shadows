@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Генерация картинок/LORA шаги.md",
+                "file": "Генерация картинок/Заметки для ИИ.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LORA шаги"
+              "title": "Заметки для ИИ"
             }
           }
         ],
@@ -233,13 +233,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "35106427617bb885",
+  "active": "403f39b817e2b7df",
   "lastOpenFiles": [
+    "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
+    "Генерация картинок/RealVisXL_V5.0_Lightning_fp16.md",
     "Генерация картинок/Заметки для ИИ.md",
     "Генерация картинок/LORA шаги.md",
     "Генерация картинок/Inpaint.md",
-    "Генерация картинок/RealVisXL_V5.0_Lightning_fp16.md",
-    "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
     "РУССКИЙ ЯЗЫК.md",
     "Без названия",
     "Генерация картинок/Сравнения.md",
