@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Генерация картинок/LORA шаги.md",
+                "file": "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LORA шаги"
+              "title": "JuggernautXL_Ragnarok_ByRunDiffusion"
             }
           }
         ],
@@ -235,8 +235,8 @@
   },
   "active": "35106427617bb885",
   "lastOpenFiles": [
-    "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
     "Генерация картинок/LORA шаги.md",
+    "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
     "РУССКИЙ ЯЗЫК.md",
     "Без названия",
     "Генерация картинок/Сравнения.md",
