@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "РУССКИЙ ЯЗЫК.md",
+                "file": "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "РУССКИЙ ЯЗЫК"
+              "title": "JuggernautXL_Ragnarok_ByRunDiffusion"
             }
           }
         ],
@@ -235,8 +235,8 @@
   },
   "active": "35106427617bb885",
   "lastOpenFiles": [
-    "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
     "РУССКИЙ ЯЗЫК.md",
+    "Генерация картинок/JuggernautXL_Ragnarok_ByRunDiffusion.md",
     "Без названия",
     "Генерация картинок/Сравнения.md",
     "Генерация картинок/RealVisXL_V5.0_Lightning_fp16.md",
