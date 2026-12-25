@@ -55,12 +55,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Разное.md",
+                "file": "Игра/Промпт.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Разное"
+              "title": "Промпт"
             }
           },
           {
@@ -275,15 +278,15 @@
   },
   "active": "e1dd8a632f2ecca0",
   "lastOpenFiles": [
+    "Игра/memory.md",
+    "Игра/Промпт.md",
+    "Разное.md",
     "РАБОТА СТРОЙКА/Механизаторов 15Б/Работа смета.md",
     "РАБОТА СТРОЙКА/Механизаторов 15Б/Материал.md",
-    "Игра/Промпт.md",
     "РАБОТА СТРОЙКА/Механизаторов 15Б",
     "РАБОТА СТРОЙКА",
-    "Игра/memory.md",
     "Игра академия/prompt.md",
     "Без названия 1.md",
-    "Разное.md",
     "Без названия",
     "Без названия.md",
     "Идеи.md",
