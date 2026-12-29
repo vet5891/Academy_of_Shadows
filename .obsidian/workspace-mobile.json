@@ -55,7 +55,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ночь.md",
+                "file": "Разное.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -63,7 +63,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Ночь"
+              "title": "Разное"
             }
           },
           {
@@ -278,6 +278,7 @@
   },
   "active": "e1dd8a632f2ecca0",
   "lastOpenFiles": [
+    "Ночь.md",
     "Игра/Промпт.md",
     "Без названия 1.md",
     "Идеи.md",
@@ -290,7 +291,6 @@
     "РАБОТА СТРОЙКА",
     "Игра академия/prompt.md",
     "Без названия",
-    "Ночь.md",
     "Генерация картинок/Сравнения.md",
     "Генерация картинок/RealVisXL_V5.0_Lightning_fp16.md",
     "РУССКИЙ ЯЗЫК.md",
